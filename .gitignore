@@ -1,0 +1,6 @@
+# Environment variables
+.env
+
+# Spring secrets
+application-local.yml
+application-secrets.yml
