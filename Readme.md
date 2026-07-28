@@ -26,7 +26,7 @@ A full stack authentication system built with Spring Boot and React.
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/your-username/zsecurity.git
+git clone https://github.com/itagiabhi2006-sys/AuthenticFlow.git
 cd zsecurity
 ```
 
